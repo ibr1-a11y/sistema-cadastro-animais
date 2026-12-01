@@ -22,3 +22,4 @@ cd C:\Users\Aluno\.gemini\antigravity\scratch\cadastro_animais
 ```powershell
 .\venv\Scripts\python.exe -m unittest discover -s tests -v
 ```
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/8c563cad-7f27-484a-af45-08bc7f8b96ee" />
